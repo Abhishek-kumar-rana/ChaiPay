@@ -10,4 +10,6 @@ public interface MerchantRepository extends JpaRepository<Merchant, UUID> {
 
 
     boolean existsByMobile(String mobile);
+
+
 }

@@ -1,0 +1,22 @@
+databaseChangeLog:
+  - changeSet:
+      id: 003-payment-merchant-created-index
+      author: chaipay
+
+      preConditions:
+        - onFail: MARK_RAN
+        - not:
+            - indexExists:
+                tableName: payment
+                indexName: idx_payment_merchant_created
+
+      changes:
+        - createIndex:
+            tableName: payment
+            indexName: idx_payment_merchant_created
+            columns:
+              - column:
+                  name: merchant_id
+              - column:
+                  name: created_on
+                  descending: true
