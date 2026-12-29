@@ -3,3 +3,7 @@ databaseChangeLog:
       file: db/changelog/changes/001-create-merchant.yaml
   - include:
       file: db/changelog/changes/002-create-payment.yaml
+  - include:
+      file: db/changelog/changes/003-payment-merchant-created-index.yaml
+  - include:
+      file: db/changelog/changes/004-create-payment-merchant-created-index.yaml

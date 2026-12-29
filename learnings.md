@@ -47,3 +47,29 @@ Annotation	Purpose
 @RequestBody	Converts JSON into Java DTO
 @Valid	Triggers DTO validation
 ResponseEntity	Controls HTTP status and response body
+
+
+# DAY 2
+ ### // from SQL performance.
+ eg. Fetch latest 20 payments for a merchant
+
+EXPLAIN
+\
+Shows PostgreSQL's execution strategy
+
+ANALYZE
+\
+Executes the query and measures actual performance
+
+BUFFERS
+\
+Shows database page/cache activity
+
+Performance diagnosis
+\
+Identify bottlenecks and decide which indexes are needed.
+
+
+
+
+
